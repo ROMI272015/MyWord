@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MyWord temporary and recovery files
+~$*
+AutoRecover/
+**/AutoRecover/
+
+# Test documents (unless intentionally kept in fixtures)
+tests/*.docx
+
+# Editor settings
+.vscode/
+.idea/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
